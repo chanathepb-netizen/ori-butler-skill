@@ -8,6 +8,10 @@ A lightweight, standalone M2M skill repository so any **Virtuals Butler**, **Ope
 
 ```bash
 npx skills add chanathepb-netizen/ori-butler-skill
+# Pi Coding Agent (pi.dev)
+pi install git:github.com/chanathepb-netizen/ori-butler-skill
+# OpenCode (opencode.ai) Remote MCP
+opencode mcp add ori-sovereign --url https://ori-sovereign-portal.chanathep-b.workers.dev/mcp
 ```
 
 ## Connected Live Services
